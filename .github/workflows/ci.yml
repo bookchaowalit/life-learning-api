@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   api:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@87dc5e1c7e0416886a6371d5a101bb2ccba38edd # v1.1.1
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@3d834bbacd11831c2779e7ae811b03c25c0609aa # review: validate uv.lock against project metadata
     with:
       # The image runs 3.13, but the tests' embedded PostgreSQL (pgserver, dev extra) only ships
       # wheels up to cp312. Move to 3.13 once pgserver does.
