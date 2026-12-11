@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   api:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@87dc5e1c7e0416886a6371d5a101bb2ccba38edd # v1.1.1
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@0b2a664563b0cced0087568a769b5c37350fa861 # v1.6.12
     with:
       # The image runs 3.13, but the tests' embedded PostgreSQL (pgserver, dev extra) only ships
       # wheels up to cp312. Move to 3.13 once pgserver does.
