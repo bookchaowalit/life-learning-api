@@ -1,6 +1,9 @@
 # Learning cell: an empty cell made from the retired SQLite tables (learning_challenges, learning_challenge_assignments).
 # The domain had no rows when it left the control plane (2026-10-11); new features are built here.
 cell: learning
+# GET /readyz: 200 when the API role reaches this cell's tables, 503 when not. It wakes a sleeping database, so
+# the uptime monitor stays on /health; only the weekly quality check asks it.
+database_readiness: true
 title: Learning
 resources:
   challenge:
